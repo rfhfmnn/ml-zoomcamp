@@ -4,7 +4,9 @@ services:
     env: docker
     plan: free
     region: oregon
-    dockerfilePath: ./Dockerfile
+    rootDir: midterm_project
+    dockerfilePath: Dockerfile
+    dockerContext: .
     healthCheckPath: /ping
     envVars:
       - key: OPTIMAL_THRESHOLD
